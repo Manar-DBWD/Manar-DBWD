@@ -1,16 +1,20 @@
-## Hi there 👋
+Hi, I’m Manar!
 
-<!--
-**Manar-DBWD/Manar-DBWD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Database & Web Development Student at Imam Abdulrahman Bin Faisal University.
 
-Here are some ideas to get you started:
+About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Interested in Web Development and Database Management.
+* Learning Data Analytics and Business Intelligence.
+* Building academic projects using different technologies.
+
+Technical Skills
+
+* Languages: HTML, CSS, JavaScript, PHP, C#
+* Databases: MySQL, SQL, PL/SQL
+* Tools: Power BI, GitHub, Figma, PowerShell
+
+Featured Projects
+
+* MoodMap – Web Development
+* Sephora – Big Data Analytics using Power BI
